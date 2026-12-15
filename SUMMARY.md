@@ -226,6 +226,7 @@
   * [Reassign Zones Manually](case-studies/reassign-zones-manually.md)
   * [Reverse Logistics](case-studies/reverse-logistics.md)
   * [No Route Mode](case-studies/no-route/README.md)
+    * [No Route Mode vs Route Mode](case-studies/no-route/no-route-mode-vs-route-mode.md)
     * [Customizing Workflow](case-studies/no-route/customize-work-flow.md)
     * [Manage the Depots / Buildings](case-studies/no-route/manage-the-depots.md)
     * [Shuttle Management](case-studies/no-route/shuttle-management.md)

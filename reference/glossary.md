@@ -62,6 +62,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Reception** | The check of the containers received from the field. See [Reception Management](../receptionmanagement/receptionmanagement.md). |
 | **Return to contractor** | The creation of return missions for the parcels that could not be delivered. See [Return to Contractor](../return-to-contractor.md). |
 | **Reverse logistics** | The flow of goods back from the customer. See [Reverse Logistics](../case-studies/reverse-logistics.md). |
+| **Route mode** | The way of working where missions are grouped into routes that you plan, optimize and follow. See [No Route Mode vs Route Mode](../case-studies/no-route/no-route-mode-vs-route-mode.md). |
 | **Route** | The ordered list of stops that a deliverer carries out with a vehicle. See [Routes](../8-6-missions-1/README.md). |
 | **Route custom field** | A field that you add to routes to collect route-level data, such as the license plate or the odometer readings, filled in by deliverers in the mobile app. See [Route Custom Fields](../8-6-missions-1/route-custom-fields.md). |
 | **Sectorization** | The automatic creation of balanced delivery sectors. See [Create Postal Zones by Territory Management (Sectorization)](../manage-studies-and-zones/create-postal-zones-by-territory-management-sectorization.md). |

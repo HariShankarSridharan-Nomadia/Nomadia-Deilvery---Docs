@@ -223,6 +223,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
+| [No Route Mode vs Route Mode](../case-studies/no-route/no-route-mode-vs-route-mode.md) | Case Studies | Compare No Route mode and route mode, and choose the mode that fits your operations. |
 | [No Route Mode](../case-studies/no-route/README.md) | Case Studies | No-Route mode is designed for companies that prioritize mission management and traceability over complex route optimization. |
 | [Nomadbot](../chatbot.md) | Nomadbot | The Nomadbot feature in Nomadia Delivery provides an automated virtual assistant for dispatchers and planners. |
 

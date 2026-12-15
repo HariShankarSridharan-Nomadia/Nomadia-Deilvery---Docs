@@ -130,6 +130,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Transfer missions between agencies on a route | [Shuttle Mission Management](8-6-missions-1/shuttle-mission-management.md) |
 | Plan night tours and real driver start points | [Planning Constraint Enhancements](simulation/planning-constraint-enhancements.md) |
 | Check where deliveries are validated, and plan routes with speeds for each hour | [Geofence Distance Check and Hourly Congestion](geofence-distance-check-and-hourly-congestion.md) |
+| Compare No Route mode and route mode | [No Route Mode vs Route Mode](case-studies/no-route/no-route-mode-vs-route-mode.md) |
 | See what is new | [Fall Release 2026](fall-release-2026/fall-release-2026.md) |
 | Find a topic by name | [Find a Topic (A–Z)](reference/find-a-topic.md) |
 | Understand a word | [Glossary](reference/glossary.md) |

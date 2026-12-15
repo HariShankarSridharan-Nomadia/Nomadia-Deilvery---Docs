@@ -41,6 +41,7 @@ No-Route mode is designed for companies that prioritize mission management and t
 
 ## Related topics
 
+* [No Route Mode vs Route Mode](no-route-mode-vs-route-mode.md)
 * [Customizing Workflow](customize-work-flow.md)
 * [Manage the Depots / Buildings](manage-the-depots.md)
 * [Shuttle Management](shuttle-management.md)

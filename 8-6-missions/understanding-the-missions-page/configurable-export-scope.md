@@ -64,6 +64,35 @@ Nomadia Delivery exports the rows that you selected with the columns of the conf
 
 ![The Export data window with the Billing saved configuration](../../.gitbook/assets/ExportScope_005.jpg)
 
+## Create a saved configuration
+
+1. In the **Export data** window, click **New configuration**.
+2. In **Name**, type a name for the configuration.
+3. In **Who can use it**, choose **Only me**, **Internal users** or **Everyone**.
+4. Add, remove and reorder the fields. The new configuration starts with the visible columns.
+5. Click **Save configuration**.
+
+To leave without saving, click **Cancel**.
+
+![A new configuration with the Name and Who can use it fields](../../.gitbook/assets/ExportScope_006.jpg)
+
+### Result
+
+The configuration appears under **Saved configurations**. Until you save it, it is shown as **Untitled configuration** with the status **Not saved yet**.
+
+## Edit a saved configuration
+
+1. In the **Export data** window, under **Saved configurations**, click the configuration.
+2. Click the pencil icon.
+3. Change the name, or add, remove and reorder the fields.
+4. Click **Save changes**. To leave without saving, click **Cancel**.
+
+![Editing the Billing saved configuration](../../.gitbook/assets/ExportScope_007.jpg)
+
+{% hint style="info" %}
+While you edit a configuration, **Who can use it** is shown as text and cannot be changed. Change it from the drop-down list next to the name when you are not editing.
+{% endhint %}
+
 ## Tips
 
 {% hint style="info" %}

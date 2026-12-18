@@ -64,6 +64,7 @@
     * [Excel-Style Column Filters](8-6-missions/understanding-the-missions-page/excel-style-column-filters.md)
     * [Shift-Click Range Selection](8-6-missions/understanding-the-missions-page/shift-click-range-selection.md)
     * [Configurable Export Scope](8-6-missions/understanding-the-missions-page/configurable-export-scope.md)
+    * [Quick Action Toolbar](8-6-missions/understanding-the-missions-page/quick-action-toolbar.md)
     * [Search for a Mission](8-6-missions/understanding-the-missions-page/search-for-a-mission.md)
     * [View a Mission information](8-6-missions/understanding-the-missions-page/view-a-mission-information.md)
 * [Routes](8-6-missions-1/README.md)

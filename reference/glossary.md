@@ -60,6 +60,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Primary zone** | The main delivery sector assigned to a team or a subcontractor. See [Study Creation with Primary Zone](../case-studies/study-creation-with-primary-zone.md). |
 | **Priority** | The urgency of a mission. See [Prioritizing a mission](../8-6-missions/prioritizing-a-mission.md). |
 | **PUDO** | A pickup and drop-off point where parcels can be left when the customer is unavailable. See [Pudo configuration](../case-studies/pudo-configuration/README.md). |
+| **Quick action toolbar** | The buttons next to the Actions menu on the Missions page, one for each action that you pinned. See [Quick Action Toolbar](../8-6-missions/understanding-the-missions-page/quick-action-toolbar.md). |
 | **Range selection** | The selection of a block of consecutive rows in a table with a click and a Shift-click. See [Shift-Click Range Selection](../8-6-missions/understanding-the-missions-page/shift-click-range-selection.md). |
 | **Reception** | The check of the containers received from the field. See [Reception Management](../receptionmanagement/receptionmanagement.md). |
 | **Return to contractor** | The creation of return missions for the parcels that could not be delivered. See [Return to Contractor](../return-to-contractor.md). |

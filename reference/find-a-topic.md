@@ -253,6 +253,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [QR Codes on Mission Extracts](../manage-document-templates/qr-codes-on-mission-extracts.md) | Manage Document Templates | QR codes on mission extracts let you print QR codes on the documents that Nomadia Delivery generates from your templates. |
+| [Quick Action Toolbar](../8-6-missions/understanding-the-missions-page/quick-action-toolbar.md) | Missions | The Quick Action Toolbar lets you pin the actions that you use most from the Actions menu, so that they appear as buttons in the toolbar of the Missions page and run in one click. |
 
 ## R
 
@@ -338,7 +339,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Web - Roles and Rights](../7-5-manage-users/web-roles-and-rights.md) | Manage Users | Roles and rights control which features a web user can access. |
-| [Winter Release 2027](../winter-release-2027/winter-release-2027.md) | Latest updates | The Winter Release 2027 gives you more control over the data that you export, with a configurable export scope, and protects your changes with a concurrent edit guard. |
+| [Winter Release 2027](../winter-release-2027/winter-release-2027.md) | Latest updates | The Winter Release 2027 gives you more control over the data that you export, with a configurable export scope, protects your changes with a concurrent edit guard, and adds a quick action toolbar. |
 
 ## Related topics
 

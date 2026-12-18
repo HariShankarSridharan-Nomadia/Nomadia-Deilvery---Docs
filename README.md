@@ -41,7 +41,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Section | What you will find |
 | ------- | ------------------ |
 | [Nomadbot](chatbot.md) | The virtual assistant that answers your questions. |
-| [Latest updates](summer-release-topics-2026/README.md) | The new features of each release: [Summer Release 2026](summer-release-topics-2026/summer-release-topics-2026.md) and [Fall Release 2026](fall-release-2026/fall-release-2026.md). |
+| [Latest updates](summer-release-topics-2026/README.md) | The new features of each release: [Summer Release 2026](summer-release-topics-2026/summer-release-topics-2026.md), [Fall Release 2026](fall-release-2026/fall-release-2026.md) and [Winter Release 2027](winter-release-2027/winter-release-2027.md). |
 | [Home Page](readme-1/README.md) | The home screen, its KPIs and its mission statuses. |
 
 ### Operations guide
@@ -118,6 +118,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Connect an external system | [Custom Actions](custom-actions.md) and [Secure API Key Management](secure-api-key-management.md) |
 | Limit the missions loaded on the Missions page | [Set missions display (prefilter)](8-6-missions/understanding-the-missions-page/pre-filters/set-missions-display-prefilter.md) |
 | Select many missions at once | [Shift-Click Range Selection](8-6-missions/understanding-the-missions-page/shift-click-range-selection.md) |
+| Choose which columns go into an export file | [Configurable Export Scope](8-6-missions/understanding-the-missions-page/configurable-export-scope.md) |
 | Copy a mission configuration | [Clone a Mission Configuration](8-6-missions/clone-a-mission-configuration.md) |
 | Move mission configurations to another account | [Import and Export Mission Configurations as JSON](8-6-missions/import-and-export-mission-configurations-as-json.md) |
 | Choose which address blocks a user profile sees | [Address List Block Visibility per User Profile](customizetheaddresslistvisibility/address-list-block-visibility-per-user-profile.md) |
@@ -131,7 +132,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Plan night tours and real driver start points | [Planning Constraint Enhancements](simulation/planning-constraint-enhancements.md) |
 | Check where deliveries are validated, and plan routes with speeds for each hour | [Geofence Distance Check and Hourly Congestion](geofence-distance-check-and-hourly-congestion.md) |
 | Compare No Route mode and route mode | [No Route Mode vs Route Mode](case-studies/no-route/no-route-mode-vs-route-mode.md) |
-| See what is new | [Fall Release 2026](fall-release-2026/fall-release-2026.md) |
+| See what is new | [Fall Release 2026](fall-release-2026/fall-release-2026.md) and [Winter Release 2027](winter-release-2027/winter-release-2027.md) |
 | Find a topic by name | [Find a Topic (A–Z)](reference/find-a-topic.md) |
 | Understand a word | [Glossary](reference/glossary.md) |
 

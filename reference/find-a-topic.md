@@ -59,6 +59,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Color coding the custom fields](../colorcodingthecustomfields.md) | Missions | Color coding custom fields in Nomadia Delivery visually highlights key data based on value ranges. |
 | [Color the deliveries](../simulation/simulation-deliveries-coloring.md) | Simulation | This page explains how to use Coloring to apply color rules to the deliveries. |
 | [Coloring and Filter](../9-7-contractors/coloring-and-filter.md) | Contractors | Use the Coloring and Filter options to organize and display data according to specific conditions. |
+| [Configurable Export Scope](../8-6-missions/understanding-the-missions-page/configurable-export-scope.md) | Missions | Configurable export scope lets you choose which columns go into the file when you export a list: the visible columns only or the full export, remembered for each object type. |
 | [Configuration Breadcrumb Navigation](../configuration-breadcrumb-navigation.md) | Configuration Breadcrumb Navigation | Configuration breadcrumb navigation lets you jump to any level of the Configuration tab with one click. |
 | [Configure Mission Pre-filters](../configuremissionprefilters.md) | Missions | The Configure Managed Mission Pre-Filters feature creates custom filter rules based on mission status and type in Nomadia Delivery. |
 | [Configure the display of mission’s statuses](../readme-1/configure-the-display-of-missions-statuses.md) | Home Page | This feature allows users to customize the mission statuses displayed on their home page dashboard. |
@@ -336,6 +337,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Web - Roles and Rights](../7-5-manage-users/web-roles-and-rights.md) | Manage Users | Roles and rights control which features a web user can access. |
+| [Winter Release 2027](../winter-release-2027/winter-release-2027.md) | Latest updates | The Winter Release 2027 gives you more control over the data that you export, with a configurable export scope. |
 
 ## Related topics
 

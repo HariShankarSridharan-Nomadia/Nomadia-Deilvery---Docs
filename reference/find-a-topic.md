@@ -220,6 +220,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Missions](../8-6-missions/README.md) | Missions | Use these pages to create, configure, and manage missions in Nomadia Delivery. |
 | [Mobile - Roles and Rights](../7-5-manage-users/mobile-roles-and-rights.md) | Manage Users | Roles and rights control which operations a mobile user can perform. |
 | [Multi Leg Missions](../case-studies/multi-leg-missions.md) | Case Studies | Nomadia Delivery uses multi-leg missions to track parcels across multiple hubs and agencies from first-mile pickup to last-mile delivery. |
+| [My Address List](../my-address-list.md) | Manage Global Address List | My Address List gives every back-office user a private address book, whose addresses appear in the delivery address autocomplete when you create a mission. |
 
 ## N
 

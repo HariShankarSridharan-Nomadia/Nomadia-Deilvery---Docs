@@ -52,6 +52,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Mission type** | The kind of mission, such as delivery, pickup, visit or drop shipping. See [Visit – A New Mission Type](../8-6-missions/visit-a-new-mission-type.md). |
 | **Multi-day route** | A route that spans several days, with overnight rest periods between the days. The Gantt view can show it as one continuous row. See [Unified Multi-Day Route View](../8-6-missions-1/unified-multi-day-route-view.md). |
 | **Multi-leg mission** | A mission tracked across several hubs and agencies, from first-mile pickup to last-mile delivery. See [Multi Leg Missions](../case-studies/multi-leg-missions.md). |
+| **My Address List** | The private address book of a back-office user. Other users, administrators and contractors can't see it, and its addresses appear in the delivery address autocomplete when the user creates a mission. See [My Address List](../my-address-list.md). |
 | **No Route mode** | A way of working focused on mission management and traceability, without route optimization. See [No Route Mode](../case-studies/no-route/README.md). |
 | **Nomadbot** | The virtual assistant of Nomadia Delivery. See [Nomadbot](../chatbot.md). |
 | **Optimization** | The calculation that builds routes from the missions, the vehicles and the constraints. See [Optimize deliveries](../simulation/simulation-deliveries-optimize.md). |

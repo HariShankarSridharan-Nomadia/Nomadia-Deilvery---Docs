@@ -145,6 +145,7 @@
   * [Auto-Assign Missions to Deliverers](7-5-manage-users/auto-assign-missions-to-deliverers.md)
 * [Manage Global Address List](manage-global-address-list.md)
   * [Control Address Sharing with Contractors](control-address-sharing-with-contractors.md)
+  * [My Address List](my-address-list.md)
 * [Manage Articles](manage-articles/README.md)
   * [Create an Article](manage-articles/create-an-article.md)
   * [Add Articles to Mission](manage-articles/add-articles-to-mission.md)

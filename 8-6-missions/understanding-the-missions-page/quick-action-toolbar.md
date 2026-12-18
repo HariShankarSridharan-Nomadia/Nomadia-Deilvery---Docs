@@ -12,7 +12,7 @@ The Quick Action Toolbar puts the actions that you use most next to the **Action
 * **Actions menu**: The menu at the left of the toolbar. It groups the actions that you can run, such as **Optimize**, **Assign**, **Urgent**, **Create & edit**, **Grouping & parcels**, **Documents & data** and **Custom actions**.
 * **Pin**: The pin icon at the right of each action in the menu. A solid pin means that the action is pinned.
 * **Pinned count**: The line at the top of the menu, for example **6 pinned**, shows how many actions are pinned.
-* **Toolbar button**: Each pinned action appears as a button next to **Actions**. A new pinned action is added at the end of the toolbar.
+* **Toolbar button**: Each pinned action appears as a button next to **Actions**. The buttons follow the order in which you pinned the actions, so a new pinned action is added at the end of the toolbar. To choose the order, pin the actions in that order.
 * **Search an action**: The search box at the top of the menu finds an action by its name.
 * **Unpin all**: The link at the top right of the menu removes all the pins at once.
 * **Number of selected rows**: When rows are selected, the **Actions** button shows how many, and the toolbar buttons are available.
@@ -62,7 +62,9 @@ The menu lists only the actions that match, with their group and their pin icon.
 
 ### Result
 
-The button disappears from the toolbar, and the pinned count goes down. The action is still available in the **Actions** menu. To remove all the pins at once, click **Unpin all**.
+The button disappears from the toolbar, and the pinned count goes down. The action is still available in the **Actions** menu.
+
+To remove all the pins at once, click **Unpin all** at the top right of the menu. All the buttons disappear from the toolbar at once, without a confirmation message, and the menu shows **No pinned action**. To rebuild your toolbar, pin the actions again.
 
 ## Tips
 

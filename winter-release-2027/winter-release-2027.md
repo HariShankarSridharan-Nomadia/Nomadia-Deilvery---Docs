@@ -1,6 +1,6 @@
 # Winter Release 2027
 
-The Winter Release 2027 gives you more control over the data that you export and better protection for your changes. Highlights include a configurable export scope: when you export a list, you choose between the columns visible in the table and the complete dataset, and Nomadia Delivery remembers your choice for each object type. They also include a concurrent edit guard: when you save a mission that another user has changed since you opened it, Nomadia Delivery shows what changed and lets you load the latest version, so that no change is silently lost.
+The Winter Release 2027 gives you more control over the data that you export and better protection for your changes. Highlights include a configurable export scope: when you export a list, you choose between the visible columns, all the columns and a saved configuration, and you can add, remove and reorder the fields before you export. They also include a concurrent edit guard: when you save a mission that another user has changed since you opened it, Nomadia Delivery shows what changed and lets you load the latest version, so that no change is silently lost.
 
 Use the table below to open the guide for each new feature.
 

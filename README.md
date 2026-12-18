@@ -119,6 +119,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Limit the missions loaded on the Missions page | [Set missions display (prefilter)](8-6-missions/understanding-the-missions-page/pre-filters/set-missions-display-prefilter.md) |
 | Select many missions at once | [Shift-Click Range Selection](8-6-missions/understanding-the-missions-page/shift-click-range-selection.md) |
 | Choose which columns go into an export file | [Configurable Export Scope](8-6-missions/understanding-the-missions-page/configurable-export-scope.md) |
+| Avoid overwriting a colleague's change when you edit a mission | [Mission Concurrent Edit Guard](8-6-missions/mission-concurrent-edit-guard.md) |
 | Copy a mission configuration | [Clone a Mission Configuration](8-6-missions/clone-a-mission-configuration.md) |
 | Move mission configurations to another account | [Import and Export Mission Configurations as JSON](8-6-missions/import-and-export-mission-configurations-as-json.md) |
 | Choose which address blocks a user profile sees | [Address List Block Visibility per User Profile](customizetheaddresslistvisibility/address-list-block-visibility-per-user-profile.md) |

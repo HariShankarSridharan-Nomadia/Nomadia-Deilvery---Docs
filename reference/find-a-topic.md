@@ -214,6 +214,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Manual Route Creation](../8-6-missions-1/manualroutecreation.md) | Routes | Manual route creation in Nomadia Delivery allows dispatchers to build and assign custom delivery routes. |
 | [Map the addresses fields from the global address list](../8-6-missions/map-the-addresses-fields-from-the-global-address-list.md) | Missions | The Global Address List offers enhanced control over how addresses are managed and accessed in Nomadia Delivery. |
 | [Merging Sub Zones](../case-studies/subsectorize-primary-zone/merging-sub-zones.md) | Case Studies | Merging sub-zones recombines divided territories once a demand surge has passed. |
+| [Mission Concurrent Edit Guard](../8-6-missions/mission-concurrent-edit-guard.md) | Missions | The Mission Concurrent Edit Guard warns you when another user has changed a mission since you opened it, and asks you to reload the latest version before editing, so that no change is silently lost. |
 | [Mission Creation Configuration](../8-6-missions/mission-creation-configuration.md) | Missions | Fields can be organized within their respective blocks/sections to structure the mission creation layout according to your requirements. |
 | [Mission Logs](../8-6-missions/mission-logs.md) | Missions | The Mission Log provides a complete audit trail of all activities performed during the lifecycle of a mission. |
 | [Missions](../8-6-missions/README.md) | Missions | Use these pages to create, configure, and manage missions in Nomadia Delivery. |
@@ -337,7 +338,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Web - Roles and Rights](../7-5-manage-users/web-roles-and-rights.md) | Manage Users | Roles and rights control which features a web user can access. |
-| [Winter Release 2027](../winter-release-2027/winter-release-2027.md) | Latest updates | The Winter Release 2027 gives you more control over the data that you export, with a configurable export scope. |
+| [Winter Release 2027](../winter-release-2027/winter-release-2027.md) | Latest updates | The Winter Release 2027 gives you more control over the data that you export, with a configurable export scope, and protects your changes with a concurrent edit guard. |
 
 ## Related topics
 

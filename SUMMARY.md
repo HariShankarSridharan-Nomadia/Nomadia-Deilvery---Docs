@@ -23,6 +23,7 @@
     * [Declaring Parcel for a container mission](declaringaparcelforacontainermission.md)
     * [Adhoc Address Creation](adhocaddresscreation.md)
   * [Mission Logs](8-6-missions/mission-logs.md)
+  * [Mission Concurrent Edit Guard](8-6-missions/mission-concurrent-edit-guard.md)
   * [Audit Logs](auditlogs.md)
   * [Select Missions from the map](8-6-missions/select-missions-from-the-map.md)
   * [Bulk Edit Mission Data](8-6-missions/bulk-edit-mission-data.md)

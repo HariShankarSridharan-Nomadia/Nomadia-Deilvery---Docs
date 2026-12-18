@@ -27,7 +27,7 @@ Configurable export scope lets you choose which columns go into the file when yo
 
 ### Result
 
-The **Export data** window opens on the **Visible columns** tab.
+The **Export data** window opens. It opens on the tab or the saved configuration that you used last. The first time, it opens on the **Visible columns** tab.
 
 ## Export the visible columns
 
@@ -64,6 +64,25 @@ Nomadia Delivery exports the rows that you selected with the columns of the conf
 
 ![The Export data window with the Billing saved configuration](../../.gitbook/assets/ExportScope_005.jpg)
 
+## The exported file
+
+When you click **Export**, Nomadia Delivery downloads an Excel file named after the page, for example `Shipments.xlsx`. The file has one sheet. The first row contains the names of the columns, in the order of the **Displayed fields** list, and each selected row has one line below it. A cell is empty when the shipment has no value for that column.
+
+In the example, the **Billing** configuration with one shipment gives a file with the columns **Branch**, **Assigned Hub (Hub)** and **AssignedTransporttaion (Flow)**, and one line of data.
+
+## Export again with Quick export
+
+**Quick export** repeats your last export without opening the window. The action is named after the configuration that you used last, for example **Quick export - Billing**.
+
+1. Select the rows that you want to export.
+2. Click **Actions** and then, under **Documents & data**, click **Quick export - Billing**.
+
+![The Quick export action in the Actions menu](../../.gitbook/assets/ExportScope_008.jpg)
+
+### Result
+
+The file downloads immediately, with the columns of the configuration that you used last.
+
 ## Create a saved configuration
 
 1. In the **Export data** window, click **New configuration**.
@@ -88,6 +107,18 @@ The configuration appears under **Saved configurations**. Until you save it, it 
 4. Click **Save changes**. To leave without saving, click **Cancel**.
 
 ![Editing the Billing saved configuration](../../.gitbook/assets/ExportScope_007.jpg)
+
+## Duplicate or delete a saved configuration
+
+1. In the **Export data** window, under **Saved configurations**, click the configuration.
+2. To make a copy, click the copy icon. A configuration named **Copy of** followed by the original name opens with the same fields. Change it if you want, then click **Save configuration**.
+3. To delete the configuration, click the trash icon, then click **Delete** when Nomadia Delivery asks **Delete** followed by the name and a question mark. To keep it, click **Cancel**.
+
+![The confirmation message before a saved configuration is deleted](../../.gitbook/assets/ExportScope_009.jpg)
+
+### Result
+
+A copy appears under **Saved configurations** when you save it. A deleted configuration disappears from the list, and the window shows the **Visible columns** tab.
 
 {% hint style="info" %}
 While you edit a configuration, **Who can use it** is shown as text and cannot be changed. Change it from the drop-down list next to the name when you are not editing.

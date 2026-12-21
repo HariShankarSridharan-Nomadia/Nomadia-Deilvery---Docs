@@ -282,6 +282,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
+| [Saved Export Column Templates](../8-6-missions/understanding-the-missions-page/saved-export-column-templates.md) | Missions | Save a column selection as a named template in the Export data window, choose who can use it, and pick it at every export of a recurring report. |
 | [Search for a Mission](../8-6-missions/understanding-the-missions-page/search-for-a-mission.md) | Missions | Search for a mission on the Missions page using one of several fields. |
 | [Secure API Key Management](../secure-api-key-management.md) | Secure API Key Management | Secure API key management lets administrators create, expire and revoke the API keys used by your integrations. |
 | [Select Missions from the map](../8-6-missions/select-missions-from-the-map.md) | Missions | Select missions from the Map view to highlight them by region and work with them in the table view. |

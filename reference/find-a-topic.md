@@ -319,6 +319,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Understanding the Mission Parameters](../8-6-missions/understanding-the-mission-parameters/README.md) | Missions | Mission parameters are the core data elements that define the characteristics, objectives, and execution details of each mission. |
 | [Understanding the Missions Page](../8-6-missions/understanding-the-missions-page/README.md) | Missions | A mission refers to a task that must be executed, typically involving a pickup location and delivery address. |
 | [Unified Multi-Day Route View](../8-6-missions-1/unified-multi-day-route-view.md) | Routes | Show each overnight route as one continuous row in the Gantt view, with its rest periods. |
+| [Unified Status Order for Container Missions](../manage-container-types/unified-status-order-for-container-missions.md) | Manage Container Types | The unified status order lets an administrator rank the statuses once for the whole account, and applies that order automatically to every child mission inside your containers. |
 | [Use graphical information](../simulation/simulation-map-graphical-information.md) | Simulation | This page explains how to use Graphical information to color the map or show the density of the points on it. |
 
 ## V

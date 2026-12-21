@@ -128,3 +128,4 @@ Deleting dashboards allows transporters to better manage and visualize data, sup
 
 * [Home Page](../readme-1/README.md)
 * [Configure the Display of my KPI](../readme-1/configure-the-display-of-my-kpi.md)
+* [New Dashboard KPIs and Performance Curves](new-dashboard-kpis-and-performance-curves.md)

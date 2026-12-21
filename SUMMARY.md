@@ -131,6 +131,7 @@
   * [Creating a Ticket](manage-tickets/creating-a-ticket.md)
   * [Automated Contractor Tickets and Reminders](manage-tickets/automated-contractor-tickets-and-reminders.md)
 * [Custom Dashboards](14-12-custom-dashboards/README.md)
+  * [New Dashboard KPIs and Performance Curves](14-12-custom-dashboards/new-dashboard-kpis-and-performance-curves.md)
 
 ## Administrator guide
 

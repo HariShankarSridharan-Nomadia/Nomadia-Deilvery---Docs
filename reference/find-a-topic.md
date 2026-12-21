@@ -226,6 +226,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
+| [New Dashboard KPIs and Performance Curves](../14-12-custom-dashboards/new-dashboard-kpis-and-performance-curves.md) | Custom Dashboards | Add the new mission KPIs to a dashboard, split a curve by user, branch, sector or shipper, rely on exact counts for multi-step missions, and filter every connected widget at once. |
 | [No Route Mode vs Route Mode](../case-studies/no-route/no-route-mode-vs-route-mode.md) | Case Studies | Compare No Route mode and route mode, and choose the mode that fits your operations. |
 | [No Route Mode](../case-studies/no-route/README.md) | Case Studies | No-Route mode is designed for companies that prioritize mission management and traceability over complex route optimization. |
 | [Nomadbot](../chatbot.md) | Nomadbot | The Nomadbot feature in Nomadia Delivery provides an automated virtual assistant for dispatchers and planners. |

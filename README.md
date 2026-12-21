@@ -127,6 +127,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Keep a private address book for the addresses I type often | [My Address List](my-address-list.md) |
 | Set one status order for every container mission | [Unified Status Order for Container Missions](manage-container-types/unified-status-order-for-container-missions.md) |
 | Reuse the same export columns for a recurring report | [Saved Export Column Templates](8-6-missions/understanding-the-missions-page/saved-export-column-templates.md) |
+| Compare how each user, branch, sector or shipper contributes to a dashboard KPI | [New Dashboard KPIs and Performance Curves](14-12-custom-dashboards/new-dashboard-kpis-and-performance-curves.md) |
 | Jump to a higher level of the Configuration tab | [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md) |
 | Give contractors access to a set of addresses | [Address List Groups for Contractors](9-7-contractors/address-list-groups-for-contractors.md) |
 | Show article totals on loading sheets | [Article Aggregation in Loading Sheets](manage-document-templates/article-aggregation-in-loading-sheets.md) |

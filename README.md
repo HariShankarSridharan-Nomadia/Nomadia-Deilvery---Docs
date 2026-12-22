@@ -75,6 +75,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | [Booking Portal](11-9-appointment-booking-portal/README.md) | Booking and rescheduling of delivery slots by customers. |
 | [Configuring Customized Surveys](15-13-configuring-customized-surveys/README.md) | Surveys and vehicle condition photos. |
 | [Customize Navigation Tabs](customize-navigation-tabs.md) | The order of the header tabs. |
+| [Collaborator Portal Customization](collaborator-portal-customization.md) | The modules, start page, Home actions, colours and logos of the portal. |
 | [Keyboard Shortcuts Configuration](keyboard-shortcuts-configuration.md) | The keyboard shortcuts of the back office. |
 | [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md) | The clickable breadcrumb trail of the Configuration tab. |
 
@@ -128,6 +129,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Set one status order for every container mission | [Unified Status Order for Container Missions](manage-container-types/unified-status-order-for-container-missions.md) |
 | Reuse the same export columns for a recurring report | [Saved Export Column Templates](8-6-missions/understanding-the-missions-page/saved-export-column-templates.md) |
 | Compare how each user, branch, sector or shipper contributes to a dashboard KPI | [New Dashboard KPIs and Performance Curves](14-12-custom-dashboards/new-dashboard-kpis-and-performance-curves.md) |
+| Shape the portal with my own colours, logos, modules and start page | [Collaborator Portal Customization](collaborator-portal-customization.md) |
 | Jump to a higher level of the Configuration tab | [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md) |
 | Give contractors access to a set of addresses | [Address List Groups for Contractors](9-7-contractors/address-list-groups-for-contractors.md) |
 | Show article totals on loading sheets | [Article Aggregation in Loading Sheets](manage-document-templates/article-aggregation-in-loading-sheets.md) |

@@ -204,6 +204,7 @@
 * [Configuring Customized Surveys](15-13-configuring-customized-surveys/README.md)
   * [Vehicle Condition Photos](15-13-configuring-customized-surveys/vehicle-condition-photos.md)
 * [Customize Navigation Tabs](customize-navigation-tabs.md)
+* [Collaborator Portal Customization](collaborator-portal-customization.md)
 * [Keyboard Shortcuts Configuration](keyboard-shortcuts-configuration.md)
 * [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md)
 

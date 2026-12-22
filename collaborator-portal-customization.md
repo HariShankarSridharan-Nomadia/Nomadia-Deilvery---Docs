@@ -76,7 +76,7 @@ The start page can't be hidden: pick another start page first. The **Configurati
 
 ![The Preview section with sample content](.gitbook/assets/PortalCustom_006.jpg)
 
-![Illustration of the preview with a custom logo, a green primary colour and yellow read-only fields](.gitbook/assets/PortalCustom_007.jpg)
+![The preview with a soft blue portal background and yellow read-only fields, before saving](.gitbook/assets/PortalCustom_007.png)
 
 ### Result
 

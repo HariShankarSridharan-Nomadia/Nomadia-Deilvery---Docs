@@ -66,5 +66,6 @@ The form shows the latest version of the mission, as your colleague saved it. Yo
 ## Related topics
 
 * [Missions](README.md)
+* [Mission Change History](mission-change-history.md)
 * [Understanding the Missions Page](understanding-the-missions-page/README.md)
 * [Winter Release 2027](../winter-release-2027/winter-release-2027.md)

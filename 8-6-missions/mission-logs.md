@@ -88,5 +88,6 @@ The proof of delivery may include:
 ## Related topics
 
 * [Missions](README.md)
+* [Mission Change History](mission-change-history.md)
 * [Audit Logs](../auditlogs.md)
 * [View a Mission information](understanding-the-missions-page/view-a-mission-information.md)

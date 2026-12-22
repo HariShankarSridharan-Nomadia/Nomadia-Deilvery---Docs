@@ -131,6 +131,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Compare how each user, branch, sector or shipper contributes to a dashboard KPI | [New Dashboard KPIs and Performance Curves](14-12-custom-dashboards/new-dashboard-kpis-and-performance-curves.md) |
 | Shape the portal with my own colours, logos, modules and start page | [Collaborator Portal Customization](collaborator-portal-customization.md) |
 | See who changed a mission, when, and the values before and after | [Mission Change History](8-6-missions/mission-change-history.md) |
+| Check how many users my account can hold and add seasonal users | [Additional Users for Peak Season](7-5-manage-users/additional-users-for-peak-season.md) |
 | Jump to a higher level of the Configuration tab | [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md) |
 | Give contractors access to a set of addresses | [Address List Groups for Contractors](9-7-contractors/address-list-groups-for-contractors.md) |
 | Show article totals on loading sheets | [Article Aggregation in Loading Sheets](manage-document-templates/article-aggregation-in-loading-sheets.md) |

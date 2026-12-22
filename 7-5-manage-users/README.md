@@ -30,6 +30,7 @@ From this screen, you can add new users, create users based on existing profiles
 * [Mobile - Roles and Rights](mobile-roles-and-rights.md)
 * [Web - Roles and Rights](web-roles-and-rights.md)
 * [Auto-Assign Missions to Deliverers](auto-assign-missions-to-deliverers.md)
+* [Additional Users for Peak Season](additional-users-for-peak-season.md)
 
 ## Related topics
 

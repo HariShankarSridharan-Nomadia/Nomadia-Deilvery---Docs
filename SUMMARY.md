@@ -146,6 +146,7 @@
   * [Mobile - Roles and Rights](7-5-manage-users/mobile-roles-and-rights.md)
   * [Web - Roles and Rights](7-5-manage-users/web-roles-and-rights.md)
   * [Auto-Assign Missions to Deliverers](7-5-manage-users/auto-assign-missions-to-deliverers.md)
+  * [Additional Users for Peak Season](7-5-manage-users/additional-users-for-peak-season.md)
 * [Manage Global Address List](manage-global-address-list.md)
   * [Control Address Sharing with Contractors](control-address-sharing-with-contractors.md)
   * [My Address List](my-address-list.md)

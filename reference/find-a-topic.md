@@ -17,7 +17,6 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Add a break](../simulation/simulation-deliveries-add-break.md) | Simulation | This page explains how to add a break to a route. |
 | [Add Articles to Mission](../manage-articles/add-articles-to-mission.md) | Manage Articles | Add articles to a mission from the Mission page so the products that are part of the delivery are tracked with the mission. |
 | [Adding a Mission](../8-6-missions/adding-a-mission-beta/README.md) | Missions | The Add interface introduces a simplified, single-page mission creation experience in Nomadia Delivery. |
-| [Additional Users for Peak Season](../7-5-manage-users/additional-users-for-peak-season.md) | Manage Users | Open My subscription in your account menu to see your subscribed and additional users, the enabled users (a user on web and mobile counts once) and the contractor users, then add seasonal users within your additional quota. |
 | [Address List Block Visibility per User Profile](../customizetheaddresslistvisibility/address-list-block-visibility-per-user-profile.md) | Contractors | Choose which blocks of the address list each user profile sees. |
 | [Address List Groups for Contractors](../9-7-contractors/address-list-groups-for-contractors.md) | Contractors | Group addresses and assign the groups to contractors so that they find the right addresses when they create missions. |
 | [Adhoc Address Creation](../adhocaddresscreation.md) | Missions | Create and save a new address on the fly while adding a mission in Nomadia Delivery. |
@@ -57,11 +56,9 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Child to Parent Inheritance](../childtoparentinheritance/childtoparentinheritance.md) | Manage Container Types | Child-to-parent inheritance automatically syncs data from child containers to parent containers. |
 | [Choose what the map shows](../simulation/simulation-map-objects-visibility.md) | Simulation | This page explains how to use Objects visibility to choose the objects, the map style and the overlays of the Map panel. |
 | [Clone a Mission Configuration](../8-6-missions/clone-a-mission-configuration.md) | Missions | Clone a mission configuration lets you create a new mission creator or mission editor configuration from an existing one. |
-| [Collaborator Portal Customization](../collaborator-portal-customization.md) | Collaborator Portal Customization | Shape the collaborator portal in Configuration > Display & navigation: module order and visibility, start page, Home quick actions, shipment form columns, colours and logos, with a preview before saving. |
 | [Color coding the custom fields](../colorcodingthecustomfields.md) | Missions | Color coding custom fields in Nomadia Delivery visually highlights key data based on value ranges. |
 | [Color the deliveries](../simulation/simulation-deliveries-coloring.md) | Simulation | This page explains how to use Coloring to apply color rules to the deliveries. |
 | [Coloring and Filter](../9-7-contractors/coloring-and-filter.md) | Contractors | Use the Coloring and Filter options to organize and display data according to specific conditions. |
-| [Configurable Export Scope](../8-6-missions/understanding-the-missions-page/configurable-export-scope.md) | Missions | Configurable export scope lets you choose which columns go into the file when you export a list: the visible columns, all the columns or a saved configuration, with the fields you choose. |
 | [Configuration Breadcrumb Navigation](../configuration-breadcrumb-navigation.md) | Configuration Breadcrumb Navigation | Configuration breadcrumb navigation lets you jump to any level of the Configuration tab with one click. |
 | [Configure Mission Pre-filters](../configuremissionprefilters.md) | Missions | The Configure Managed Mission Pre-Filters feature creates custom filter rules based on mission status and type in Nomadia Delivery. |
 | [Configure the display of mission’s statuses](../readme-1/configure-the-display-of-missions-statuses.md) | Home Page | This feature allows users to customize the mission statuses displayed on their home page dashboard. |
@@ -216,20 +213,16 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Manual Route Creation](../8-6-missions-1/manualroutecreation.md) | Routes | Manual route creation in Nomadia Delivery allows dispatchers to build and assign custom delivery routes. |
 | [Map the addresses fields from the global address list](../8-6-missions/map-the-addresses-fields-from-the-global-address-list.md) | Missions | The Global Address List offers enhanced control over how addresses are managed and accessed in Nomadia Delivery. |
 | [Merging Sub Zones](../case-studies/subsectorize-primary-zone/merging-sub-zones.md) | Case Studies | Merging sub-zones recombines divided territories once a demand surge has passed. |
-| [Mission Change History](../8-6-missions/mission-change-history.md) | Missions | Open the Changes tab of a mission's shipment record to see who changed the mission, when, from which source (back office, scan, import, API, bulk edit or mobile), and each field before and after, then export the history. |
-| [Mission Concurrent Edit Guard](../8-6-missions/mission-concurrent-edit-guard.md) | Missions | The Mission Concurrent Edit Guard warns you when you save a mission that another user has changed since you opened it, and lets you load the latest version, so that no change is silently lost. |
 | [Mission Creation Configuration](../8-6-missions/mission-creation-configuration.md) | Missions | Fields can be organized within their respective blocks/sections to structure the mission creation layout according to your requirements. |
 | [Mission Logs](../8-6-missions/mission-logs.md) | Missions | The Mission Log provides a complete audit trail of all activities performed during the lifecycle of a mission. |
 | [Missions](../8-6-missions/README.md) | Missions | Use these pages to create, configure, and manage missions in Nomadia Delivery. |
 | [Mobile - Roles and Rights](../7-5-manage-users/mobile-roles-and-rights.md) | Manage Users | Roles and rights control which operations a mobile user can perform. |
 | [Multi Leg Missions](../case-studies/multi-leg-missions.md) | Case Studies | Nomadia Delivery uses multi-leg missions to track parcels across multiple hubs and agencies from first-mile pickup to last-mile delivery. |
-| [My Address List](../my-address-list.md) | Manage Global Address List | My Address List gives every back-office user a private address book, whose addresses appear in the delivery address autocomplete when you create a mission. |
 
 ## N
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
-| [New Dashboard KPIs and Performance Curves](../14-12-custom-dashboards/new-dashboard-kpis-and-performance-curves.md) | Custom Dashboards | Add the new mission KPIs to a dashboard, split a curve by user, branch, sector or shipper, rely on exact counts for multi-step missions, and filter every connected widget at once. |
 | [No Route Mode vs Route Mode](../case-studies/no-route/no-route-mode-vs-route-mode.md) | Case Studies | Compare No Route mode and route mode, and choose the mode that fits your operations. |
 | [No Route Mode](../case-studies/no-route/README.md) | Case Studies | No-Route mode is designed for companies that prioritize mission management and traceability over complex route optimization. |
 | [Nomadbot](../chatbot.md) | Nomadbot | The Nomadbot feature in Nomadia Delivery provides an automated virtual assistant for dispatchers and planners. |
@@ -258,7 +251,6 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [QR Codes on Mission Extracts](../manage-document-templates/qr-codes-on-mission-extracts.md) | Manage Document Templates | QR codes on mission extracts let you print QR codes on the documents that Nomadia Delivery generates from your templates. |
-| [Quick Action Toolbar](../8-6-missions/understanding-the-missions-page/quick-action-toolbar.md) | Missions | The Quick Action Toolbar lets you pin the actions that you use most from the Actions menu, so that they appear as buttons in the toolbar of the Missions page and run in one click. |
 
 ## R
 
@@ -286,7 +278,6 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
-| [Saved Export Column Templates](../8-6-missions/understanding-the-missions-page/saved-export-column-templates.md) | Missions | Save a column selection as a named template in the Export data window, choose who can use it, and pick it at every export of a recurring report. |
 | [Search for a Mission](../8-6-missions/understanding-the-missions-page/search-for-a-mission.md) | Missions | Search for a mission on the Missions page using one of several fields. |
 | [Secure API Key Management](../secure-api-key-management.md) | Secure API Key Management | Secure API key management lets administrators create, expire and revoke the API keys used by your integrations. |
 | [Select Missions from the map](../8-6-missions/select-missions-from-the-map.md) | Missions | Select missions from the Map view to highlight them by region and work with them in the table view. |
@@ -324,7 +315,6 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Understanding the Mission Parameters](../8-6-missions/understanding-the-mission-parameters/README.md) | Missions | Mission parameters are the core data elements that define the characteristics, objectives, and execution details of each mission. |
 | [Understanding the Missions Page](../8-6-missions/understanding-the-missions-page/README.md) | Missions | A mission refers to a task that must be executed, typically involving a pickup location and delivery address. |
 | [Unified Multi-Day Route View](../8-6-missions-1/unified-multi-day-route-view.md) | Routes | Show each overnight route as one continuous row in the Gantt view, with its rest periods. |
-| [Unified Status Order for Container Missions](../manage-container-types/unified-status-order-for-container-missions.md) | Manage Container Types | The unified status order lets an administrator rank the statuses once for the whole account, and applies that order automatically to every child mission inside your containers. |
 | [Use graphical information](../simulation/simulation-map-graphical-information.md) | Simulation | This page explains how to use Graphical information to color the map or show the density of the points on it. |
 
 ## V
@@ -346,7 +336,6 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Web - Roles and Rights](../7-5-manage-users/web-roles-and-rights.md) | Manage Users | Roles and rights control which features a web user can access. |
-| [Winter Release 2027](../winter-release-2027/winter-release-2027.md) | Latest updates | The Winter Release 2027 gives you more control over the data that you export, with a configurable export scope, protects your changes with a concurrent edit guard, and adds a quick action toolbar. |
 
 ## Related topics
 

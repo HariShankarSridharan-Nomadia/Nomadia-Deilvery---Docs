@@ -86,7 +86,6 @@ The default order is restored, every tab is visible again and the start page is 
 
 ## Related topics
 
-* [Collaborator Portal Customization](collaborator-portal-customization.md)
 * [Keyboard Shortcuts Configuration](keyboard-shortcuts-configuration.md)
 * [Manage Users](7-5-manage-users/README.md)
 * [Home Page](readme-1/README.md)

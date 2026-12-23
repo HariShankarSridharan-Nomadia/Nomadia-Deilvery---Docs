@@ -41,7 +41,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Section | What you will find |
 | ------- | ------------------ |
 | [Nomadbot](chatbot.md) | The virtual assistant that answers your questions. |
-| [Latest updates](summer-release-topics-2026/README.md) | The new features of each release: [Summer Release 2026](summer-release-topics-2026/summer-release-topics-2026.md), [Fall Release 2026](fall-release-2026/fall-release-2026.md) and [Winter Release 2027](winter-release-2027/winter-release-2027.md). |
+| [Latest updates](summer-release-topics-2026/README.md) | The new features of each release: [Summer Release 2026](summer-release-topics-2026/summer-release-topics-2026.md) and [Fall Release 2026](fall-release-2026/fall-release-2026.md). |
 | [Home Page](readme-1/README.md) | The home screen, its KPIs and its mission statuses. |
 
 ### Operations guide
@@ -75,7 +75,6 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | [Booking Portal](11-9-appointment-booking-portal/README.md) | Booking and rescheduling of delivery slots by customers. |
 | [Configuring Customized Surveys](15-13-configuring-customized-surveys/README.md) | Surveys and vehicle condition photos. |
 | [Customize Navigation Tabs](customize-navigation-tabs.md) | The order of the header tabs. |
-| [Collaborator Portal Customization](collaborator-portal-customization.md) | The modules, start page, Home actions, colours and logos of the portal. |
 | [Keyboard Shortcuts Configuration](keyboard-shortcuts-configuration.md) | The keyboard shortcuts of the back office. |
 | [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md) | The clickable breadcrumb trail of the Configuration tab. |
 
@@ -119,19 +118,9 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Connect an external system | [Custom Actions](custom-actions.md) and [Secure API Key Management](secure-api-key-management.md) |
 | Limit the missions loaded on the Missions page | [Set missions display (prefilter)](8-6-missions/understanding-the-missions-page/pre-filters/set-missions-display-prefilter.md) |
 | Select many missions at once | [Shift-Click Range Selection](8-6-missions/understanding-the-missions-page/shift-click-range-selection.md) |
-| Choose which columns go into an export file | [Configurable Export Scope](8-6-missions/understanding-the-missions-page/configurable-export-scope.md) |
-| Run the actions that you use most in one click | [Quick Action Toolbar](8-6-missions/understanding-the-missions-page/quick-action-toolbar.md) |
-| Avoid overwriting a colleague's change when you edit a mission | [Mission Concurrent Edit Guard](8-6-missions/mission-concurrent-edit-guard.md) |
 | Copy a mission configuration | [Clone a Mission Configuration](8-6-missions/clone-a-mission-configuration.md) |
 | Move mission configurations to another account | [Import and Export Mission Configurations as JSON](8-6-missions/import-and-export-mission-configurations-as-json.md) |
 | Choose which address blocks a user profile sees | [Address List Block Visibility per User Profile](customizetheaddresslistvisibility/address-list-block-visibility-per-user-profile.md) |
-| Keep a private address book for the addresses I type often | [My Address List](my-address-list.md) |
-| Set one status order for every container mission | [Unified Status Order for Container Missions](manage-container-types/unified-status-order-for-container-missions.md) |
-| Reuse the same export columns for a recurring report | [Saved Export Column Templates](8-6-missions/understanding-the-missions-page/saved-export-column-templates.md) |
-| Compare how each user, branch, sector or shipper contributes to a dashboard KPI | [New Dashboard KPIs and Performance Curves](14-12-custom-dashboards/new-dashboard-kpis-and-performance-curves.md) |
-| Shape the portal with my own colours, logos, modules and start page | [Collaborator Portal Customization](collaborator-portal-customization.md) |
-| See who changed a mission, when, and the values before and after | [Mission Change History](8-6-missions/mission-change-history.md) |
-| Check how many users my account can hold and add seasonal users | [Additional Users for Peak Season](7-5-manage-users/additional-users-for-peak-season.md) |
 | Jump to a higher level of the Configuration tab | [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md) |
 | Give contractors access to a set of addresses | [Address List Groups for Contractors](9-7-contractors/address-list-groups-for-contractors.md) |
 | Show article totals on loading sheets | [Article Aggregation in Loading Sheets](manage-document-templates/article-aggregation-in-loading-sheets.md) |
@@ -142,7 +131,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Plan night tours and real driver start points | [Planning Constraint Enhancements](simulation/planning-constraint-enhancements.md) |
 | Check where deliveries are validated, and plan routes with speeds for each hour | [Geofence Distance Check and Hourly Congestion](geofence-distance-check-and-hourly-congestion.md) |
 | Compare No Route mode and route mode | [No Route Mode vs Route Mode](case-studies/no-route/no-route-mode-vs-route-mode.md) |
-| See what is new | [Fall Release 2026](fall-release-2026/fall-release-2026.md) and [Winter Release 2027](winter-release-2027/winter-release-2027.md) |
+| See what is new | [Fall Release 2026](fall-release-2026/fall-release-2026.md) |
 | Find a topic by name | [Find a Topic (A–Z)](reference/find-a-topic.md) |
 | Understand a word | [Glossary](reference/glossary.md) |
 

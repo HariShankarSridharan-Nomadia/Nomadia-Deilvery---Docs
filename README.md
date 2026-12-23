@@ -133,6 +133,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | See who changed a mission, when, and the values before and after | [Mission Change History](8-6-missions/mission-change-history.md) |
 | Check how many users my account can hold and add seasonal users | [Additional Users for Peak Season](7-5-manage-users/additional-users-for-peak-season.md) |
 | Find missions that match one set of conditions or another (AND/OR) | [Advanced AND/OR Filters](8-6-missions/understanding-the-missions-page/advanced-and-or-filters.md) |
+| Turn an existing PDF or Word document into a new document template with AI | [AI Document Template Import](manage-document-templates/ai-document-template-import.md) |
 | Jump to a higher level of the Configuration tab | [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md) |
 | Give contractors access to a set of addresses | [Address List Groups for Contractors](9-7-contractors/address-list-groups-for-contractors.md) |
 | Show article totals on loading sheets | [Article Aggregation in Loading Sheets](manage-document-templates/article-aggregation-in-loading-sheets.md) |

@@ -153,3 +153,4 @@ The document templates are deleted successfully.
 * [Accessing eCMR](accessing-ecmr.md)
 * [QR Codes on Mission Extracts](qr-codes-on-mission-extracts.md)
 * [Document Support by Mission Type](document-support-by-mission-type.md)
+* [AI Document Template Import](ai-document-template-import.md)

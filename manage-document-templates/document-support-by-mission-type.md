@@ -85,3 +85,4 @@ When you generate sticker labels, the **Generate sticker labels** window shows t
 * [Article Aggregation in Loading Sheets](article-aggregation-in-loading-sheets.md)
 * [Drop Shipping Missions](../8-6-missions/drop-shipping-missions.md)
 * [Visit – A New Mission Type](../8-6-missions/visit-a-new-mission-type.md)
+* [AI Document Template Import](ai-document-template-import.md)

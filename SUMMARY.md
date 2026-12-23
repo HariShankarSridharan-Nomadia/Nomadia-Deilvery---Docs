@@ -122,6 +122,7 @@
   * [Coloring and Filter](9-7-contractors/coloring-and-filter.md)
   * [Contractor Restrictions](9-7-contractors/contractor-restrictions.md)
   * [Fixed and Recurring Plans](9-7-contractors/13-11-fixed-and-recurring-plans.md)
+  * [Bulk Edit Contractors, Subcontractors and Users](9-7-contractors/bulk-edit-contractors-subcontractors-and-users.md)
   * [Reception Management](receptionmanagement/receptionmanagement.md)
 * [Subcontractor Management](10-8-subcontractor-management/README.md)
   * [Register a Subcontractor](10-8-subcontractor-management/register-a-subcontractor.md)

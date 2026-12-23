@@ -47,6 +47,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | ----- | ------- | -------------------- |
 | [Booking Portal](../11-9-appointment-booking-portal/README.md) | Booking Portal | Use the booking portal to let customers book and reschedule delivery slots. |
 | [Booking slots](../11-9-appointment-booking-portal/booking-slots/README.md) | Booking Portal | The I-Frame Booking Portal gives transporters a flexible and seamless booking solution that can be directly embedded into contractor websites. |
+| [Bulk Edit Contractors, Subcontractors and Users](../9-7-contractors/bulk-edit-contractors-subcontractors-and-users.md) | Contractors | Tick several contractors, subcontractors or users, open Actions > Bulk edit, change only the fields that you need, check the change counter, and then save. |
 | [Bulk Edit Mission Data](../8-6-missions/bulk-edit-mission-data.md) | Missions | Bulk editing mission data enables large-scale updates to mission information, reducing manual effort and saving time by avoiding repetitive tasks. |
 | [Bulk Update Mission Status](../8-6-missions/bulk-update-mission-status.md) | Missions | Bulk update mission status lets you change the status of several missions in a single action instead of updating each mission one by one. |
 

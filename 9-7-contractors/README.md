@@ -39,3 +39,4 @@ Use the topics below to register contractors, create contractor users, and manag
 
 * [Subcontractor Management](../10-8-subcontractor-management/README.md)
 * [Manage Users](../7-5-manage-users/README.md)
+* [Bulk Edit Contractors, Subcontractors and Users](bulk-edit-contractors-subcontractors-and-users.md)

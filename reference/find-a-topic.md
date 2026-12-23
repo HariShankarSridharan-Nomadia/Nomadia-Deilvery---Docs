@@ -268,6 +268,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | ----- | ------- | -------------------- |
 | [Reassign Zones Manually](../case-studies/reassign-zones-manually.md) | Case Studies | Manual zone reassignment allows you to move missions to a new territory layout on your own terms. |
 | [Reception Management](../receptionmanagement/receptionmanagement.md) | Contractors | The reception management feature allows dispatchers to manage, verify, and track container deliveries from the field. |
+| [Redesigned Missions, Routes and Forms](../8-6-missions/redesigned-missions-routes-and-forms.md) | Missions | Use the redesigned Mission list and Actions menu, switch the Routes tile between the Gantt, list, calendar and single-route views, and create or edit missions with the redesigned mission creator and mission editor. |
 | [Reduced fixed duration](../case-studies/reduced-fixed-duration.md) | Case Studies | The Reduced Fixed Duration feature optimizes bulk deliveries by adjusting time estimates for multiple packages at a single location. |
 | [Refresh KPI date and Mission statuses](../readme-1/refresh-kpi-date-and-mission-statuses.md) | Home Page | This feature allows users to manually refresh the mission KPIs and statistics displayed on the home page. |
 | [Register a Contractor](../9-7-contractors/registration.md) | Contractors | In the Nomadia Delivery application, contractors must be registered by the transporter before they can upload mission data. |

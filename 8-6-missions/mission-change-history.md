@@ -92,5 +92,6 @@ The change history of the mission is exported, so that you can share it, for exa
 * [Missions](README.md)
 * [Mission Logs](mission-logs.md)
 * [Mission Concurrent Edit Guard](mission-concurrent-edit-guard.md)
+* [Redesigned Missions, Routes and Forms](redesigned-missions-routes-and-forms.md)
 * [View a Mission information](understanding-the-missions-page/view-a-mission-information.md)
 * [Winter Release 2027](../winter-release-2027/winter-release-2027.md)

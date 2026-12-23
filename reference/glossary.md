@@ -80,6 +80,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Shuttle** | A transportation resource that moves goods between buildings. See [Shuttle Management](../case-studies/no-route/shuttle-management.md). |
 | **Shuttle mission** | A mission that travels on a route only to be transferred to another agency, and that isn’t delivered on that route. See [Shuttle Mission Management](../8-6-missions-1/shuttle-mission-management.md). |
 | **Simulation** | The result of a route optimization, which you review and adjust before validating the routes. See [Simulation](../simulation/simulation.md). |
+| **Single-route view** | The view of the Routes tile that shows one route on its timeline with the table of its events. Open it by double-clicking a route in the Gantt view. See [Redesigned Missions, Routes and Forms](../8-6-missions/redesigned-missions-routes-and-forms.md). |
 | **Speed pattern** | The time frames of a day with the speed profile that each time frame uses, for variable speeds according to the time. See [Geofence Distance Check and Hourly Congestion](../geofence-distance-check-and-hourly-congestion.md). |
 | **Start at first visit** | A resource or team option that starts the route at the first visit instead of the start address. See [Planning Constraint Enhancements](../simulation/planning-constraint-enhancements.md). |
 | **Status** | The stage of a mission in its lifecycle, such as Created, Loaded or Delivered. See [Customizing Status Labels](../8-6-missions/customizing-status-labels.md). |

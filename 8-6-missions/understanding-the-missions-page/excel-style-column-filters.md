@@ -79,4 +79,5 @@ The filter row is shown or hidden for this table only. The other tables, such as
 
 * [Understanding the Missions Page](README.md)
 * [Filter the Table using Criteria](filter-the-table-using-criteria.md)
+* [Advanced AND/OR Filters](advanced-and-or-filters.md)
 * [Search for a Mission](search-for-a-mission.md)

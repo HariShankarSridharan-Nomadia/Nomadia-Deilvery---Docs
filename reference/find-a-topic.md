@@ -21,6 +21,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Address List Block Visibility per User Profile](../customizetheaddresslistvisibility/address-list-block-visibility-per-user-profile.md) | Contractors | Choose which blocks of the address list each user profile sees. |
 | [Address List Groups for Contractors](../9-7-contractors/address-list-groups-for-contractors.md) | Contractors | Group addresses and assign the groups to contractors so that they find the right addresses when they create missions. |
 | [Adhoc Address Creation](../adhocaddresscreation.md) | Missions | Create and save a new address on the fly while adding a mission in Nomadia Delivery. |
+| [Advanced AND/OR Filters](../8-6-missions/understanding-the-missions-page/advanced-and-or-filters.md) | Missions | Click Advanced on the filter bar of the Mission table to build groups of conditions joined by AND inside a group and by OR between groups, check the live count and the query in plain words, and then apply it. |
 | [Alert Management](../alertmanagement.md) | Alert Management | Alert Threshold Management in Nomadia Delivery allows dispatchers to set operational trigger limits. |
 | [Analysis charts](../simulation/simulation-analysis-charts.md) | Simulation | This page explains what each chart of the Analysis panel shows. |
 | [Analyze the results](../simulation/simulation-analysis.md) | Simulation | This page explains how to use the Analysis panel to access analysis charts and better understand the results. |

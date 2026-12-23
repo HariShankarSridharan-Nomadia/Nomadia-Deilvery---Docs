@@ -63,6 +63,7 @@
     * [Change the order of mission status shortcuts](8-6-missions/understanding-the-missions-page/change-the-order-of-mission-status-shortcuts.md)
     * [Filter the Table using Criteria](8-6-missions/understanding-the-missions-page/filter-the-table-using-criteria.md)
     * [Excel-Style Column Filters](8-6-missions/understanding-the-missions-page/excel-style-column-filters.md)
+    * [Advanced AND/OR Filters](8-6-missions/understanding-the-missions-page/advanced-and-or-filters.md)
     * [Shift-Click Range Selection](8-6-missions/understanding-the-missions-page/shift-click-range-selection.md)
     * [Configurable Export Scope](8-6-missions/understanding-the-missions-page/configurable-export-scope.md)
     * [Saved Export Column Templates](8-6-missions/understanding-the-missions-page/saved-export-column-templates.md)

@@ -138,6 +138,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Update many contractors, subcontractors or users in one action | [Bulk Edit Contractors, Subcontractors and Users](9-7-contractors/bulk-edit-contractors-subcontractors-and-users.md) |
 | Save my panel arrangement as a layout and switch layouts in one click | [Workspace Layouts](8-6-missions/workspace-layouts.md) |
 | Design the pages my customers use to follow their delivery | [Customer Experience Pages](11-9-appointment-booking-portal/customer-experience-pages.md) |
+| Check that every vehicle can carry its route, and get an alert when a route exceeds its capacity | [Route Capacity Alerts](route-capacity-alerts.md) |
 | Jump to a higher level of the Configuration tab | [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md) |
 | Give contractors access to a set of addresses | [Address List Groups for Contractors](9-7-contractors/address-list-groups-for-contractors.md) |
 | Show article totals on loading sheets | [Article Aggregation in Loading Sheets](manage-document-templates/article-aggregation-in-loading-sheets.md) |

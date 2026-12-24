@@ -186,6 +186,7 @@
     * [Send Email Reports via API](manage-notifications/customize-email-templates/send-email-reports-via-api.md)
   * [SMS](manage-notifications/sms.md)
 * [Alert Management](alertmanagement.md)
+* [Route Capacity Alerts](route-capacity-alerts.md)
 * [Geofence Distance Check and Hourly Congestion](geofence-distance-check-and-hourly-congestion.md)
 * [Manage Studies & Zones:](manage-studies-and-zones/README.md)
   * [Manage Postal Zones](manage-studies-and-zones/manage-postal-zones.md)

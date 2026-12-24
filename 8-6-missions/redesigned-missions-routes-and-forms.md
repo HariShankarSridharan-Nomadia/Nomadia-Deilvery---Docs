@@ -97,4 +97,5 @@ The mission editor matches the mission creator, tabs and all. For the history of
 * [Understanding the Missions Page](understanding-the-missions-page/README.md)
 * [Quick Action Toolbar](understanding-the-missions-page/quick-action-toolbar.md)
 * [Mission Change History](mission-change-history.md)
+* [Workspace Layouts](workspace-layouts.md)
 * [Winter Release 2027](../winter-release-2027/winter-release-2027.md)

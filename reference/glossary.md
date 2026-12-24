@@ -97,6 +97,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Validate a route** | Confirm the routes of a simulation so that they can be used and published. See [Validate routes](../simulation/simulation-routes-validate.md). |
 | **Vehicle fleet** | The vehicles used for deliveries, with their capacities and constraints. See [Manage Vehicle Fleets](../manage-vehicle-fleets/README.md). |
 | **Visit** | A mission type for a visit to a customer location without a pickup or a delivery. See [Visit – A New Mission Type](../8-6-missions/visit-a-new-mission-type.md). |
+| **Workspace layout** | A saved arrangement of panels, such as the mission table, the route table, the map and the details, that you switch to in one click on the Missions, Simulation or Fulfillment page. See [Workspace Layouts](../8-6-missions/workspace-layouts.md). |
 
 ## Related topics
 

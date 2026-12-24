@@ -351,6 +351,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | ----- | ------- | -------------------- |
 | [Web - Roles and Rights](../7-5-manage-users/web-roles-and-rights.md) | Manage Users | Roles and rights control which features a web user can access. |
 | [Winter Release 2027](../winter-release-2027/winter-release-2027.md) | Latest updates | The Winter Release 2027 gives you more control over the data that you export, with a configurable export scope, protects your changes with a concurrent edit guard, and adds a quick action toolbar. |
+| [Workspace Layouts](../8-6-missions/workspace-layouts.md) | Missions | Arrange the panels of the Missions, Simulation or Fulfillment page, save the view with Save as, share it or keep it private, switch layouts in one click, and star your default layout. |
 
 ## Related topics
 

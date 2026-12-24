@@ -136,6 +136,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Turn an existing PDF or Word document into a new document template with AI | [AI Document Template Import](manage-document-templates/ai-document-template-import.md) |
 | Find my way around the redesigned Missions, Routes and mission form screens | [Redesigned Missions, Routes and Forms](8-6-missions/redesigned-missions-routes-and-forms.md) |
 | Update many contractors, subcontractors or users in one action | [Bulk Edit Contractors, Subcontractors and Users](9-7-contractors/bulk-edit-contractors-subcontractors-and-users.md) |
+| Save my panel arrangement as a layout and switch layouts in one click | [Workspace Layouts](8-6-missions/workspace-layouts.md) |
 | Jump to a higher level of the Configuration tab | [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md) |
 | Give contractors access to a set of addresses | [Address List Groups for Contractors](9-7-contractors/address-list-groups-for-contractors.md) |
 | Show article totals on loading sheets | [Article Aggregation in Loading Sheets](manage-document-templates/article-aggregation-in-loading-sheets.md) |

@@ -81,3 +81,4 @@ You don't need to do anything. When the customer books a slot, the reminders tha
 * [Booking Portal](README.md)
 * [Configure the Portal](booking-slots/configure-the-portal.md)
 * [Register a Contractor](../9-7-contractors/registration.md)
+* [Customer Experience Pages](customer-experience-pages.md)

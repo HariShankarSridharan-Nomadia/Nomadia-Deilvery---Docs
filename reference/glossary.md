@@ -38,6 +38,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Custom action** | A button that calls an external system from a screen of the back office. See [Custom Actions](../custom-actions.md). |
 | **Custom dashboard** | A dashboard of indicators that you build and customize. See [Custom Dashboards](../14-12-custom-dashboards/README.md). |
 | **Custom field** | A field that you add to missions, addresses or contractors to record your own data. See [Custom Fields](../8-6-missions/custom-fields.md). |
+| **Customer experience pages** | The pages that your customers use to follow a delivery, from before the delivery to after it or its cancellation, designed in Configuration and published with your branding. See [Customer Experience Pages](../11-9-appointment-booking-portal/customer-experience-pages.md). |
 | **Deliverer** | The driver who carries out the missions of a route with the mobile app. See [Auto-Assign Missions to Deliverers](../7-5-manage-users/auto-assign-missions-to-deliverers.md). |
 | **Depot** | The building where routes start and end, and where goods are stored. See [Manage the Depots / Buildings](../case-studies/no-route/manage-the-depots.md). |
 | **Document template** | A Word template used to generate documents, such as route sheets, stickers and mission extracts. See [Manage Document Templates](../manage-document-templates/README.md). |
